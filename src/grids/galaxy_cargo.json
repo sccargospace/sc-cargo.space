@@ -5,7 +5,7 @@
     "Galaxy [Cargo Concept]"
   ],
   "official": {
-    "capacity": 720,
+    "capacity": 792,
     "groups": [
       {
         "x": 2,
@@ -46,7 +46,7 @@
             "y": 0,
             "z": 0,
             "width": 6,
-            "height": 2,
+            "height": 3,
             "length": 12
           },
           {
