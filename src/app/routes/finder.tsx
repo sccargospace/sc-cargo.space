@@ -7,7 +7,6 @@ import {
   Alert, Divider, Link, FormControlLabel, Checkbox,
 } from "@mui/material";
 import {
-  Search as SearchIcon,
   RestartAlt as RestartIcon,
   Launch as LaunchIcon,
 } from "@mui/icons-material";
@@ -61,7 +60,7 @@ export const FinderRoute = () => {
       results: [] as FinderResult[],
       hasSearched: false,
       // Filter states
-      showConceptShips: true,
+      //showConceptShips: true,
       showUnofficialGrids: true,
     }
   );
@@ -91,9 +90,9 @@ export const FinderRoute = () => {
     return finderState.results
       .filter((result: FinderResult) => {
         // Filter concept ships
-        if (!finderState.showConceptShips && isConceptShip(result)) {
-          return false;
-        }
+        // if (!finderState.showConceptShips && isConceptShip(result)) {
+        //   return false;
+        // }
 
         // Filter unofficial grids
         if (!finderState.showUnofficialGrids && result.useUnofficial) {
@@ -325,13 +324,12 @@ export const FinderRoute = () => {
                 variant={isMobile ? "h6" : "h5"}
                 sx={{ display: 'flex', alignItems: 'center', gap: 1 }}
               >
-                <SearchIcon fontSize={isMobile ? "medium" : "large"} sx={{ color: 'text.primary' }} />
-                Results ({getFilteredResults().length} of {finderState.results.length})
+                Results ({getFilteredResults().length})
               </Typography>
 
               {finderState.results.length > 0 && (
                 <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap' }}>
-                  <FormControlLabel
+                  {/* <FormControlLabel
                     control={
                       <Checkbox
                         checked={finderState.showConceptShips}
@@ -342,7 +340,7 @@ export const FinderRoute = () => {
                     }
                     label={<Typography variant="body2">Concepts</Typography>}
                     sx={{ mr: 0 }}
-                  />
+                  /> */}
                   <FormControlLabel
                     control={
                       <Checkbox
@@ -352,7 +350,7 @@ export const FinderRoute = () => {
                         color="primary"
                       />
                     }
-                    label={<Typography variant="body2">Unofficial</Typography>}
+                    label={<Typography variant="body2">Include unofficial grids</Typography>}
                     sx={{ mr: 0 }}
                   />
                 </Box>
@@ -413,9 +411,9 @@ export const FinderRoute = () => {
                               {/* {result.perfectFit && (
                                 <Chip label="Perfect Fit" color="success" size="small" />
                               )} */}
-                              {isConceptShip(result) && (
+                              {/* {isConceptShip(result) && (
                                 <Chip label="Concept" color="warning" size="small" variant="outlined" />
-                              )}
+                              )} */}
                               {result.useUnofficial && (
                                 <Chip label="Unofficial" color="info" size="small" variant="outlined" />
                               )}
