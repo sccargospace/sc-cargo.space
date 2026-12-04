@@ -9,8 +9,6 @@ import {
   OpenInNew as OpenInNewIcon,
   BugReport as BugReportIcon,
   GitHub as GitHubIcon,
-  RocketLaunch as RocketIcon,
-  Forum as ForumIcon,
   PrivacyTip as PrivacyTipIcon
 } from "@mui/icons-material";
 
@@ -118,29 +116,6 @@ export const AboutModal = ({ isOpen, onClose }: AboutModalProps) => {
                     startIcon={<PrivacyTipIcon />}
                   >
                     Privacy
-                  </Button>
-                  <Button
-                    variant="text"
-                    color="inherit"
-                    size="small"
-                    href="https://robertsspaceindustries.com/community-hub/user/bjax"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    startIcon={<ForumIcon />}
-                  >
-                    RSI
-                  </Button>
-                  <Button
-                    variant="text"
-                    color="inherit"
-                    size="small"
-                    href="https://www.robertsspaceindustries.com/enlist?referral=STAR-CB9X-6C5M"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    startIcon={<RocketIcon />}
-                    sx={{ maxWidth: '100%' }}
-                  >
-                    Referral: STAR-CB9X-6C5M
                   </Button>
                   <Button
                     variant="text"
