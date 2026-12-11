@@ -79,9 +79,9 @@ export const FinderRoute = () => {
   /**
    * Checks if a vehicle is a concept ship based on its name
    */
-  const isConceptShip = (result: FinderResult): boolean => {
-    return result.schema.name.toLowerCase().includes('concept');
-  };
+  // const isConceptShip = (result: FinderResult): boolean => {
+  //   return result.schema.name.toLowerCase().includes('concept');
+  // };
 
   /**
    * Applies filters to the search results and sorts by utilization descending
