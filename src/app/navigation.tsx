@@ -212,15 +212,18 @@ export const AppNavigation = ({ sx }: AppNavigationProps) => {
       >
         <Box
           sx={{
-            display: 'flex',
+            display: 'grid',
+            // mobile doesnt have nav buttons in navbar.
+            gridTemplateColumns: IsMobile() ? '1fr auto' : '1fr auto 1fr',
             alignItems: 'center',
-            minHeight: "56px", // Ensure consistent height
-            padding: "0 8px", // Reduce padding for more space
-            justifyContent: 'space-between', // Distribute space evenly
+            minHeight: "56px",
+            // fro desktop, align logo with the sidebar content.
+            // for mobile, less alignment as there is no sidebar and its already tight
+            padding: IsMobile() ? "0 8px" : "0 16px",
           }}
         >
           {/* Logo with Mobile Menu */}
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, minWidth: 0 }}>
             {/* Mobile Page Navigation - Mobile only */}
             {IsMobile() && <MobilePageNavigation />}
 
@@ -241,7 +244,7 @@ export const AppNavigation = ({ sx }: AppNavigationProps) => {
           )}
 
           {/* Action Buttons */}
-          <Box sx={{ display: 'flex', alignItems: 'center' }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }}>
             <Stack
               direction="row"
               spacing={0.5} // Reduced spacing for mobile

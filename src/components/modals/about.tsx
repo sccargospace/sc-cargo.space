@@ -55,7 +55,7 @@ export const AboutModal = ({ isOpen, onClose }: AboutModalProps) => {
   return (
     <>
       <DialogBox
-        title="About Cargo Grid Viewer"
+        title="About sc-cargo.space"
         open={isOpen}
         onClose={onClose}
         width="lg"

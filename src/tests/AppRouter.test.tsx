@@ -184,7 +184,7 @@ describe("Viewer routing", () => {
       const user = userEvent.setup();
       renderApp(url);
 
-      const home = screen.getByRole("link", { name: "Cargo Grid Viewer home" });
+      const home = screen.getByRole("link", { name: "sc-cargo.space home" });
       expect(home).toHaveAttribute("href", "/");
       await user.click(home);
 
@@ -199,7 +199,7 @@ describe("Viewer routing", () => {
   it("preserves Back and Forward navigation after returning Home", async () => {
     const user = userEvent.setup();
     renderApp("/#/viewer/cutter-official");
-    await user.click(screen.getByRole("link", { name: "Cargo Grid Viewer home" }));
+    await user.click(screen.getByRole("link", { name: "sc-cargo.space home" }));
 
     await act(async () => window.history.back());
     await waitFor(() => {
@@ -224,7 +224,7 @@ describe("Viewer routing", () => {
     const user = userEvent.setup();
     renderApp("/#/viewer/cutter-official");
 
-    screen.getByRole("link", { name: "Cargo Grid Viewer home" }).focus();
+    screen.getByRole("link", { name: "sc-cargo.space home" }).focus();
     await user.keyboard("{Enter}");
 
     expect(window.location.href).toBe(`${window.location.origin}/`);

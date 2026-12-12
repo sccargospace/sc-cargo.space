@@ -38,7 +38,7 @@ export const AppIcon = () => {
       <Box
         component="a"
         href="/"
-        aria-label="Cargo Grid Viewer home"
+        aria-label="sc-cargo.space home"
         onClick={handleClick}
         sx={{
           display: "flex",
@@ -53,7 +53,7 @@ export const AppIcon = () => {
         <Box
           component="img"
           src="/logo.png"
-          alt="Cargo Grid Viewer"
+          alt=""
           sx={{
             height: "1.5rem",
             width: "auto",
@@ -63,17 +63,22 @@ export const AppIcon = () => {
           }}
         />
         <Typography
-          fontStyle="italic"
           variant={isMobile ? "h6" : "h5"}
           component="div"
           sx={{
             position: "relative",
             color: theme.canvasColors.text,
-            fontWeight: 600,
+            fontWeight: 700,
+            letterSpacing: "-0.02em",
             fontSize: isMobile ? "1rem" : undefined,
             zIndex: 1
           }}>
-          {isMobile ? "Cargo grids" : "Cargo Grid Viewer"}
+          sc-cargo
+          {/* lets make the . a different color */}
+          <Box component="span" sx={{ color: "text.secondary" }}>
+            .
+          </Box>
+          space
         </Typography>
       </Box>
     </Box>
